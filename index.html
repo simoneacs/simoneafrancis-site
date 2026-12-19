@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simone A. Francis | Educator, Builder, Innovator, Curator</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23fed100' stroke='%23111' stroke-width='4'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='900' font-size='34' text-anchor='middle' fill='%23111'%3ES%3C/text%3E%3C/svg%3E">
+<meta name="claude:search" content="A one-page personal website for an educator, founder and curator. Bold transit-map styling: thick colored route lines, round line bullets and station-style timeline, on a white ground with a large portrait. Sections cover four roles linked from the intro, a quote with three values, filterable student journeys, a featured venture with a service panel, work history, awards, talks, a short story and an inquiry form that routes by topic.">
+<meta name="description" content="Simone A. Francis: educator, builder, innovator, and curator. Founder of Anansi Creative Studio and Woven.">
+<link rel="canonical" href="https://simoneafrancis.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://simoneafrancis.com/">
+<meta property="og:site_name" content="Simone A. Francis">
+<meta property="og:title" content="Simone A. Francis | Educator, Builder, Innovator, Curator">
+<meta property="og:description" content="Across campuses, companies, and communities, I connect people to the power that’s already theirs. Founder of Anansi Creative Studio and Woven.">
+<meta property="og:image" content="https://simoneafrancis.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Simone A. Francis, Educator, Builder, Innovator, and Curator, beside colored subway-style lines">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0e0e10);
+  --ink:light-dark(#111111,#f4f3ef);
+  --soft:light-dark(#4a4a4a,#c4c2bb);
+  --rule:light-dark(#111111,#f4f3ef);
+  --panel:light-dark(#f4f3ef,#1a1a1d);
+  --sign:#111111;
+  --green:#00853f;   /* Educator, Jamaica green */
+  --orange:#ff6319;  /* Builder */
+  --blue:#0a5bd3;    /* Innovator */
+  --gold:#fed100;    /* Curator, Jamaica gold */
+  --red:#e2231a;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",Arial,sans-serif;font-stretch:80%;font-weight:900;line-height:1.02;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5vw,52px)}
+h3{font-size:clamp(22px,2.4vw,28px);font-stretch:88%;font-weight:800}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+
+/* Station sign header */
+header{position:sticky;top:0;z-index:5;background:var(--sign);color:#fff;border-bottom:6px solid var(--gold);padding:10px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.mark{font:800 20px/1 Archivo,Arial,sans-serif;font-stretch:85%;text-decoration:none;display:flex;align-items:center;gap:10px}
+.hdr{display:flex;align-items:center;gap:14px}
+.hcta{color:#fff;font-weight:700;font-size:15px;text-decoration:none;padding:10px 4px}
+.hcta:hover,.hcta:focus-visible{text-decoration:underline;text-underline-offset:5px}
+.menu{position:relative}
+.mbtn{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 16px 8px 12px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font:700 15px/1 Inter,sans-serif;cursor:pointer}
+.mbtn:hover,.mbtn:focus-visible,.mbtn[aria-expanded=true]{background:#fff;color:#111}
+.ico{display:grid;gap:3px;width:20px}
+.ico i{display:block;height:4px;border-radius:2px;background:var(--green)}
+.ico i:nth-child(2){background:var(--orange);width:80%}.ico i:nth-child(3){background:var(--blue);width:90%}.ico i:nth-child(4){background:var(--gold);width:70%}
+@media(prefers-reduced-motion:no-preference){.mbtn .ico i{transition:width .25s}.mbtn:hover .ico i,.mbtn[aria-expanded=true] .ico i{width:100%}}
+.mlist{position:absolute;right:0;top:calc(100% + 12px);min-width:250px;list-style:none;margin:0;padding:14px 10px;background:#111;border:3px solid #fff;border-radius:20px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.mlist::before{content:"";position:absolute;left:28px;top:26px;bottom:26px;width:4px;background:#444;border-radius:2px}
+.mlist a{position:relative;display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:12px;color:#fff;text-decoration:none;font-weight:700}
+.mlist a:hover,.mlist a:focus-visible{background:#26262a}
+.mlist b{width:16px;height:16px;border-radius:50%;border:3px solid #111;box-shadow:0 0 0 2px #fff;flex:none;position:relative;z-index:1;margin-left:2px}
+footer nav{display:flex;gap:4px 18px;flex-wrap:wrap}
+footer nav a{text-decoration:none;font-weight:600;padding:8px 0}
+
+/* Line bullets */
+.b{--c:var(--ink);display:inline-grid;place-items:center;width:1.7em;height:1.7em;border-radius:50%;background:var(--c);color:#fff;font:800 1em/1 Archivo,Arial,sans-serif;font-stretch:100%;flex:none}
+.b.g{--c:var(--green)}.b.o{--c:var(--orange);color:#111}.b.u{--c:var(--blue)}.b.y{--c:var(--gold);color:#111}
+.roles{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0 26px;font:800 clamp(18px,2vw,23px)/1 Archivo,Arial,sans-serif;font-stretch:90%}
+.roles a{display:flex;align-items:center;gap:9px;text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
+.roles a:hover,.roles a:focus-visible{border-bottom-color:currentColor}
+.card.flash{outline:5px solid var(--c);outline-offset:6px}
+@media(prefers-reduced-motion:no-preference){.card.flash{animation:pop .7s ease}@keyframes pop{40%{transform:scale(1.015)}}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding-top:clamp(36px,6vw,80px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(54px,9.5vw,124px);font-stretch:75%}
+.lede{font:800 clamp(24px,2.6vw,32px)/1.15 Archivo,Arial,sans-serif;font-stretch:90%;max-width:34ch;text-wrap:balance}
+.intro{color:var(--soft);max-width:58ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 20px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;border:3px solid var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:hover,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.portrait{position:relative;z-index:1;justify-self:end;width:min(100%,440px);margin:0}
+.portrait img{border-radius:28px;border:6px solid var(--ink);aspect-ratio:4/5;object-fit:cover;width:100%;height:auto;background:#cfe0e8}
+.tag{position:absolute;left:-18px;bottom:28px;background:var(--gold);color:#111;font:800 15px/1.2 Archivo,Arial,sans-serif;font-stretch:90%;padding:10px 14px;border-radius:12px;border:3px solid #111;max-width:230px}
+.lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.lines path{fill:none;stroke-width:16;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.hero{padding-bottom:clamp(120px,12vw,150px)}
+.car{position:absolute;left:0;top:0;width:54px;height:12px;margin:-6px 0 0 -27px;border-radius:6px;background:#fff;box-shadow:0 0 12px rgba(255,255,255,.55);opacity:0;pointer-events:none;z-index:0;will-change:transform}
+.car::before{content:"";position:absolute;inset:3px 7px;border-radius:2px;background:repeating-linear-gradient(90deg,#3a4048 0 7px,transparent 7px 11px)}
+@media(prefers-reduced-motion:no-preference){
+  .origin .term{animation:pulse 2.4s ease-out infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 5px var(--bg),0 0 0 9px var(--gold),0 0 0 9px rgba(254,209,0,.55)}70%{box-shadow:0 0 0 5px var(--bg),0 0 0 9px var(--gold),0 0 0 26px rgba(254,209,0,0)}100%{box-shadow:0 0 0 5px var(--bg),0 0 0 9px var(--gold),0 0 0 26px rgba(254,209,0,0)}}
+}
+
+.mission{background:var(--blue);color:#fff}
+.mission blockquote{margin:0;max-width:20ch;font:900 clamp(40px,6.4vw,84px)/1.02 Archivo,Arial,sans-serif;font-stretch:76%}
+.mission cite{display:block;margin-top:16px;font:600 16px/1.4 Inter,sans-serif;font-style:normal;color:#dfe9ff}
+.believe{margin:40px 0 18px;font-size:19px;max-width:60ch}
+.values{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.values li{display:flex;gap:14px;align-items:flex-start;background:rgba(0,0,0,.18);border-radius:18px;padding:18px}
+.values .b{font-size:18px}
+.values strong{display:block;font:800 21px/1.15 Archivo,Arial,sans-serif;font-stretch:88%;margin-bottom:6px}
+.values span{font-size:15.5px;line-height:1.5}
+.wv{background:#111;color:#fff;border-top:14px solid var(--orange)}
+.wv .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:start}
+.wv blockquote{margin:0 0 28px;font:900 clamp(28px,3.9vw,48px)/1.06 Archivo,Arial,sans-serif;font-stretch:76%}
+.wv blockquote cite{display:block;margin-top:14px;font:600 16px/1.4 Inter,sans-serif;font-style:normal}
+.wv p{font-size:17px}
+.wv .btn{background:var(--orange);color:#111;border-color:var(--orange)}
+.wv .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.wv blockquote{color:#fff}.wv blockquote cite{color:var(--orange)}
+.lab{color:#111}
+.lab{background:#fff;border:3px solid #111;border-radius:24px;padding:26px}
+.lab .kicker{font-weight:700;font-size:15px;color:#555;margin-bottom:6px}
+.lab h3{margin-bottom:12px}
+.lab ol{margin:0 0 20px;padding-left:1.2em}
+.lab li{margin-bottom:6px}
+@media(max-width:860px){.values,.wv .wrap{grid-template-columns:minmax(0,1fr)}}
+/* Roles */
+.what{background:var(--panel)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:36px}
+.head p{margin:0;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{--c:var(--ink);background:var(--bg);border:3px solid var(--ink);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.card .top{background:var(--c);color:#fff;padding:18px 22px;display:flex;align-items:center;gap:12px}
+.card .top .b{background:#fff;color:var(--c);font-size:20px}
+.card .top h3{color:inherit}
+.card.y .top,.card.o .top{color:#111}
+.card.y .top .b{background:#111;color:var(--gold)}
+.card .body{padding:22px 22px 20px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .body p{font-size:16px}
+.card .acts{margin-top:14px;display:flex;flex-wrap:wrap;gap:10px}
+.card .body .hl{margin-top:8px;flex:1}
+.card .acts a{font-weight:700;text-decoration:none;border-bottom:3px solid var(--c);padding:6px 0}
+.card.g{--c:var(--green)}.card.o{--c:var(--orange)}.card.u{--c:var(--blue)}.card.y{--c:var(--gold)}
+.card.g .top .b{color:var(--green)}.card.o .top .b{background:#111;color:var(--orange)}.card.u .top .b{color:var(--blue)}
+.hl{margin-top:8px;padding:18px;border-radius:16px;background:var(--panel);border-left:0}
+.hk{display:block;font-size:13px;font-weight:700;color:var(--soft);margin-bottom:4px}
+.hl strong{display:block;font:800 20px/1.2 Archivo,Arial,sans-serif;font-stretch:88%;margin-bottom:6px}
+.hl .big{font-size:38px;font-weight:900;color:var(--c);display:inline;line-height:.8}
+.card.y .hl .big{color:light-dark(#8a6d00,var(--gold))}
+.hl p{margin:0;font-size:15.5px}
+
+.stops{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.stops li{display:flex;align-items:center;gap:5px;padding:5px 9px;border-radius:999px;background:var(--bg);border:1.5px solid var(--ink);font:700 12.5px/1.1 Inter,sans-serif}
+.stops li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);flex:none}
+.pill-o li::before{background:var(--orange)}
+.stops.pill-o{display:grid;grid-template-columns:repeat(2,max-content)}
+@media(max-width:560px){.stops.pill-o{display:flex}}
+.journeys{border-top:14px solid var(--gold)}
+.filt{display:flex;flex-wrap:wrap;gap:10px;margin:-12px 0 24px}
+.filt button{min-height:44px;padding:8px 18px;border-radius:999px;border:3px solid var(--ink);background:transparent;color:var(--ink);font:700 15px/1 Inter,sans-serif;cursor:pointer}
+.filt button.on{background:var(--gold);border-color:var(--gold);color:#111}
+.filt button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.trips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.trips li{border:3px solid var(--ink);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.trips .yr{display:flex;justify-content:space-between;align-items:center;font:900 26px/1 Archivo,Arial,sans-serif;font-stretch:80%}
+.trips .soon{font:700 13px/1 Inter,sans-serif;background:var(--gold);color:#111;padding:6px 10px;border-radius:999px}
+.trips .pl{font:900 clamp(24px,2.4vw,30px)/1.05 Archivo,Arial,sans-serif;font-stretch:80%;padding-top:10px;border-top:8px solid var(--gold)}
+.trips .t{font-size:15.5px;color:var(--soft);line-height:1.4}
+@media(max-width:980px){.trips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.trips{grid-template-columns:minmax(0,1fr)}}
+/* Work as a route */
+.route{list-style:none;margin:0;padding:0;position:relative}
+.route::after{content:"";position:absolute;left:calc(6.5em + 13px);bottom:-34px;height:44px;width:12px;background:repeating-linear-gradient(var(--green) 0 8px,transparent 8px 14px)}
+.route::before{content:"";position:absolute;left:calc(6.5em + 13px);top:10px;bottom:10px;width:12px;border-radius:6px;background:var(--green)}
+.route li{display:grid;grid-template-columns:6.5em 38px minmax(0,1fr);align-items:start;padding:10px 0}
+.route .yr{font:800 17px/1.4 Archivo,Arial,sans-serif;font-stretch:90%;text-align:right;padding-right:8px;color:var(--soft)}
+.route .dot{width:26px;height:26px;border-radius:50%;background:var(--bg);border:6px solid var(--ink);margin:1px 0 0 6px;position:relative;z-index:1}
+.route .role{padding-left:10px;font-weight:700;font-size:17.5px;line-height:1.35}
+.route .org{display:block;font-weight:500;color:var(--soft);font-size:16px}
+.origin{display:grid;grid-template-columns:6.5em 38px minmax(0,1fr);margin-top:30px;align-items:start}
+.origin .term{grid-column:2;width:38px;height:38px;border-radius:50%;background:var(--gold);border:6px solid var(--ink);box-shadow:0 0 0 5px var(--bg),0 0 0 9px var(--gold);margin-left:0;position:relative;z-index:1}
+.origin > div{grid-column:3;padding:4px 0 0 16px}
+.origin .otag{display:inline-block;font:700 13px/1 Inter,sans-serif;background:var(--gold);color:#111;padding:6px 10px;border-radius:999px;margin-bottom:10px}
+.origin h3{font-size:clamp(22px,2.6vw,30px);max-width:28ch;margin-bottom:8px}
+.origin p{color:var(--soft);margin:0}
+.edu{margin-top:40px;padding:20px 22px;border:3px solid var(--ink);border-radius:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px;font-size:15.5px}
+.edu b{display:block;font-size:18px}
+.edu b{font-family:Archivo,Arial,sans-serif;font-stretch:90%}
+
+/* Recognition on gold */
+.honors{background:var(--gold);color:#111}
+.honors .head p{color:#333}
+.awards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;list-style:none;margin:0 0 56px;padding:0}
+.awards li{background:#fff;border:3px solid #111;border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.awards .y{font:900 30px/1 Archivo,Arial,sans-serif;font-stretch:80%}
+.awards .n{font-weight:700;line-height:1.3}
+.awards .f{font-size:14.5px;color:#444}
+.talks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.talks li{padding:14px 0;border-top:3px solid #111;display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:12px}
+.talks .y{font:900 20px/1.3 Archivo,Arial,sans-serif;font-stretch:85%}
+.talks i{font-weight:700;font-style:normal}
+.talks span{display:block;font-size:15px;color:#333}
+.honors h3{margin-bottom:16px}
+
+.tcta{margin-top:28px}
+.honors .btn{background:#111;color:#fff;border-color:#111}
+.honors .btn.ghost{background:transparent;color:#111}
+.honors .btn:hover,.honors .btn:focus-visible{outline-color:#111}
+
+/* Gallery */
+.gallery{border-top:14px solid var(--green)}
+.gnav{display:flex;gap:10px}
+.gbtn{width:48px;height:48px;border-radius:50%;border:3px solid var(--ink);background:transparent;color:var(--ink);font:800 20px/1 Inter,sans-serif;cursor:pointer}
+.gbtn:hover,.gbtn:focus-visible{background:var(--gold);color:#111;border-color:var(--gold)}
+.shots{list-style:none;margin:0;padding:4px 0 12px;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin}
+.shots li{flex:none;scroll-snap-align:start}
+.shots figure{margin:0}
+.shots img{height:clamp(260px,34vw,400px);width:auto;border-radius:20px;border:4px solid var(--ink);display:block;object-fit:cover}
+.shots figcaption{margin-top:10px;font:700 15px/1.3 Inter,sans-serif;color:var(--soft)}
+
+/* Offers on blue */
+.offers{background:var(--blue);color:#fff}
+.offers .head p{color:#dfe9ff}
+.olist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.olist li{position:relative;background:#fff;color:#111;border-radius:20px;padding:34px 20px 20px;display:flex;flex-direction:column;gap:8px}
+.olist li::before{content:"";position:absolute;top:14px;left:20px;right:20px;height:8px;border-radius:99px;background:var(--c)}
+.olist .b{font-size:17px}
+.olist h3{font-size:22px;line-height:1.1}
+.olist p{margin:0;font-size:15.5px}
+.olist .for{font-size:14px;font-weight:700;color:#444;margin-top:auto;padding-top:6px}
+.olist a{align-self:flex-start;font-weight:800;color:#111;text-decoration:none;border-bottom:3px solid var(--c);padding:6px 0}
+.olist li:nth-child(3) a{border-bottom-color:#8a6d00}
+@media(max-width:980px){.olist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.olist{grid-template-columns:minmax(0,1fr)}}
+
+/* Why on green */
+.why{background:var(--green);color:#fff}
+.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
+.why blockquote{margin:0;font:900 clamp(30px,4.2vw,50px)/1.06 Archivo,Arial,sans-serif;font-stretch:78%}
+.why blockquote cite{display:block;margin-top:16px;font:600 16px/1.4 Inter,sans-serif;font-style:normal;color:var(--gold)}
+.why p{font-size:18px}
+.note{font-size:14px;opacity:.85}
+
+/* Contact sign */
+.cgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:36px;align-items:start}
+.tally{margin-top:-6px}
+.tally iframe{display:block;border:0;width:100%}
+.contact .tfall{margin:8px 0 0;font-size:14px;color:#bdbab2}
+.contact .tfall a{color:#fff;font-weight:700}
+.direct h3{margin-bottom:14px}
+.direct p{margin:0 0 14px;font-size:16px;color:#fff}
+.direct span{display:block;font-size:14px;color:#bdbab2}
+.direct a{font-weight:700;overflow-wrap:anywhere}
+@media(max-width:760px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+.contact{background:var(--sign);color:#fff}
+.contact h2{font-size:clamp(40px,7vw,88px);font-stretch:75%;margin-bottom:22px}
+.contact p{font-size:clamp(18px,1.8vw,21px);max-width:60ch;color:#e8e6df}
+.contact .btn{background:var(--gold);color:#111;border-color:var(--gold)}
+.contact .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.strip{display:flex;height:14px;margin-top:56px}
+.strip i{flex:1}
+footer{background:var(--sign);color:#cfcdc6;padding:22px max(5vw,16px) 34px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+footer nav a{color:#fff}
+
+@media(max-width:980px){
+  .cards{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}
+  .edu{grid-template-columns:minmax(0,1fr)}
+  .card .body > p{min-height:0}
+  .awards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .talks{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:760px){
+  .hero .wrap,.why .wrap{grid-template-columns:minmax(0,1fr)}
+  .portrait{justify-self:center;width:min(100%,380px)}
+  .tag{left:10px}
+  .hcta{display:none}
+  .lines{display:none}
+  .route li{grid-template-columns:4.2em 38px minmax(0,1fr)}
+  .route::before,.route::after{left:calc(4.2em + 13px)}
+  .origin{grid-template-columns:4.2em 38px minmax(0,1fr)}
+}
+@media(max-width:420px){.awards{grid-template-columns:minmax(0,1fr)}}
+.honors .more{display:none;cursor:pointer;font:700 16px/1 Inter,sans-serif;margin:-36px 0 48px}
+@media(max-width:760px){.awards.clip li:nth-child(n+5){display:none}.honors .more{display:inline-flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top"><span class="b y" aria-hidden="true">S</span>Simone A. Francis</a>
+    <div class="hdr">
+      <a class="hcta" href="#offers">Work with me</a>
+      <div class="menu">
+        <button id="menu-btn" class="mbtn" aria-expanded="false" aria-controls="menu-list">
+          <span class="ico" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Stops
+        </button>
+        <ul id="menu-list" class="mlist" hidden>
+          <li><a href="#what"><b style="background:var(--orange)"></b>What I do</a></li>
+          <li><a href="#journeys"><b style="background:var(--gold)"></b>Learning journeys</a></li>
+          <li><a href="#woven"><b style="background:var(--orange)"></b>Woven</a></li>
+          <li><a href="#work"><b style="background:var(--green)"></b>Work</a></li>
+          <li><a href="#recognition"><b style="background:var(--gold)"></b>Recognition</a></li>
+          <li><a href="#gallery"><b style="background:var(--green)"></b>In the room</a></li>
+          <li><a href="#offers"><b style="background:var(--blue)"></b>Work with me</a></li>
+          <li><a href="#contact"><b style="background:var(--orange)"></b>Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <svg class="lines" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-90 900 H640 L700 840 V-90" stroke="var(--green)"/>
+    <path d="M-90 925 H652 L725 852 V-90" stroke="var(--orange)"/>
+    <path d="M-90 950 H664 L750 864 V-90" stroke="var(--blue)"/>
+    <path d="M-90 975 H676 L775 876 V-90" stroke="var(--gold)"/>
+  </svg>
+  <span class="car" id="car" aria-hidden="true"></span>
+  <div class="wrap">
+    <div>
+      <h1>Simone A. Francis</h1>
+      <div class="roles" aria-label="Educator, builder, innovator, curator">
+        <a href="#educator" data-card><b class="b g">E</b>Educator</a>
+        <a href="#founder" data-card><b class="b o">B</b>Builder</a>
+        <a href="#innovator" data-card><b class="b u">I</b>Innovator</a>
+        <a href="#curator" data-card><b class="b y">C</b>Curator</a>
+      </div>
+      <p class="lede">Across campuses, companies, and communities, I connect people to the power that’s already theirs.</p>
+      <p class="intro">I’m a West Indian educator, curator, and community builder, and the daughter of Jamaican small-business owners. At NYU, I lead strategic community engagement for 850+ first-generation and low-income students. Through Anansi Creative Studio, I curate experiences that amplify Black and Brown stories, and I built Woven™, the trust standard for Black and Brown-owned businesses in New York.</p>
+      <div class="btns">
+        <a class="btn" href="#offers">Work with me</a>
+        <a class="btn ghost" href="https://wovenvillage.com">Explore Woven</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="simone.jpg" width="720" height="900" alt="Portrait of Simone A. Francis in glasses and a black and cream varsity jacket, against a pale blue backdrop">
+      <figcaption class="tag">Next stop: community.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band mission" aria-label="What I believe">
+  <div class="wrap">
+    <blockquote>“Without community, there is no liberation.”<cite>Audre Lorde, “The Master’s Tools Will Never Dismantle the Master’s House” (1979), published in <i>Sister Outsider</i> (1984)</cite></blockquote>
+    <p class="believe">I bring people together to design experiences that open doors and create lasting impact. My work rests on three values.</p>
+    <ul class="values">
+      <li><b class="b o">1</b><div><strong>Impact and advocacy</strong><span>Building programs, partnerships, and strategies that widen access to opportunity and deliver measurable results.</span></div></li>
+      <li><b class="b g">2</b><div><strong>Voice and storytelling</strong><span>Centering the people closest to the work, so every community finds its story reflected and valued.</span></div></li>
+      <li><b class="b y">3</b><div><strong>Innovative learning</strong><span>Reimagining how people learn, gather, and grow, with experiences that are practical, inclusive, and memorable.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band what" id="what">
+  <div class="wrap">
+    <div class="head">
+      <h2>What I do</h2>
+      <p>Four lines, one destination: communities that thrive.</p>
+    </div>
+    <div class="cards">
+      <article class="card o" id="founder" tabindex="-1">
+        <div class="top"><span class="b">B</span><h3>Builder</h3></div>
+        <div class="body">
+          <p><strong>Anansi Creative Studio</strong> is my New York cultural studio for BIPOC creatives and entrepreneurs, from a three-venue exhibition series featuring 20+ creative narratives to a relief drive that distributed 7,000+ items in Jamaica.</p>
+          <div class="hl">
+            <span class="hk">Highlight</span>
+            <strong>Woven™ launched with <span class="big">10</span> founding partners</strong>
+            <p>The trust standard for Black and Brown-owned businesses in New York, live since August 21, 2026. Members nominate and rate businesses on four pillars:</p>
+            <ul class="stops pill-o"><li>Product Quality &amp; Craft</li><li>Customer Experience</li><li>Community Impact</li><li>Brand Values</li></ul>
+          </div>
+          <div class="acts">
+            <a href="#woven">More on Woven</a>
+          </div>
+        </div>
+      </article>
+      <article class="card g" id="educator" tabindex="-1">
+        <div class="top"><span class="b">E</span><h3>Educator</h3></div>
+        <div class="body">
+          <p>For more than ten years, I’ve helped first-generation, low-income, and historically excluded students find belonging, build community, and build meaningful careers, on campuses from NYC to Shanghai, China.</p>
+          <div class="hl">
+            <span class="hk">Highlight</span>
+            <strong>Career pathways with employer partners</strong>
+            <p>Companies and organizations I’ve partnered with so first-generation and low-income students can explore careers firsthand:</p>
+            <ul class="stops" id="stops"></ul>
+          </div>
+          <div class="acts">
+            <a href="#contact">Invite me to speak or facilitate</a>
+          </div>
+        </div>
+      </article>
+      <article class="card u" id="innovator" tabindex="-1">
+        <div class="top"><span class="b">I</span><h3>Innovator</h3></div>
+        <div class="body">
+          <p>I design and build digital products for people doing community work, including the Woven app and website. I lead from an interdisciplinary lens, learn quickly by doing, and I am always looking for opportunities to enhance my toolkit across education, public policy, technology, entrepreneurship, and community development.</p>
+          <div class="hl">
+            <span class="hk">Highlight</span>
+            <strong><span class="big">$100M</span> a year in projected capital</strong>
+            <p>Financing models for a multi-year youth development investment strategy, co-developed as a graduate consultant to the City of Atlanta’s Mayor’s Office of Partnerships and Policy.</p>
+          </div>
+          <div class="acts">
+            <a href="#contact">Partner with me</a>
+          </div>
+        </div>
+      </article>
+      <article class="card y" id="curator" tabindex="-1">
+        <div class="top"><span class="b">C</span><h3>Curator</h3></div>
+        <div class="body">
+          <p>Through Woven, I plan community service initiatives, intimate gatherings, and community building events hosted in and alongside brick-and-mortar Black and Brown-owned businesses in NYC. For students, I design learning journeys, leadership development programs, social impact curriculum, and communications strategy.</p>
+          <div class="hl">
+            <span class="hk">Highlight</span>
+            <strong>Stock the Block: Giving Back to NYC</strong>
+            <p>A Woven service initiative organizing, packing, and distributing hundreds of care kits for New Yorkers in need, in collaboration with nonprofits like Street Service.</p>
+          </div>
+          <div class="acts">
+            <a href="https://www.instagram.com/woven.village/">Explore Woven events</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band journeys" id="journeys">
+  <div class="wrap">
+    <div class="head">
+      <h2><span class="b y" style="font-size:.6em;vertical-align:middle">C</span> Curated learning journeys</h2>
+      <p>Domestic and international immersions I designed for students, newest first.</p>
+    </div>
+    <div class="filt" role="group" aria-label="Filter journeys">
+      <button type="button" class="on" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="us" aria-pressed="false">United States</button>
+      <button type="button" data-f="intl" aria-pressed="false">International</button>
+    </div>
+    <ol class="trips" id="trips"></ol>
+  </div>
+</section>
+
+<section class="band wv" id="woven">
+  <div class="wrap">
+    <div>
+      <h2 style="margin-bottom:28px">Woven™</h2>
+      <blockquote>“I’m on a mission to transform the relationship consumers have with Black and Brown-owned businesses through trust and accountability.”<cite>Simone A. Francis, Founder</cite></blockquote>
+      <p>Woven is a membership app and community platform I designed and shipped end to end. Founded on the principle that “it takes a village,” it cultivates a community of consumers, businesses, organizations, and brands that intentionally give back, open doors, build wealth collectively, and lift while climbing.</p>
+      <p>Businesses become Woven Certified only after a check across four pillars aligned with industry standards. Members rate businesses on those same pillars, and owners get anonymized insights that build a culture of ongoing feedback and recognition.</p>
+      <div class="btns">
+        <a class="btn" href="https://wovenvillage.com">Explore Woven</a>
+        <a class="btn ghost" href="https://apps.apple.com/app/id6772830708">Nominate a business</a>
+      </div>
+    </div>
+    <aside class="lab" aria-label="The Lab by Woven">
+      <p class="kicker">A Woven service</p>
+      <h3>The Lab by Woven</h3>
+      <p>Your guests know what worked. The Lab turns what they say into what to do next, for anyone who hosts pop-ups, dinners, panels, markets, workshops, or series.</p>
+      <ol>
+        <li>Share your event’s goal and what you spend.</li>
+        <li>Guests answer a short, anonymous form on their phones.</li>
+        <li>You get a report on what to keep, fix, and try, plus a 30-day check-in.</li>
+      </ol>
+      <p style="font-size:15px">Open to everyone who gathers people, with a commitment to Black and Brown organizers.</p>
+      <a class="btn" href="https://wovenvillage.com/thelab">Learn about The Lab</a>
+    </aside>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="head">
+      <h2>The route so far</h2>
+      <p>Every stop, newest first.</p>
+    </div>
+    <ol class="route" id="route"></ol>
+    <div class="origin">
+      <span class="term" aria-hidden="true"></span>
+      <div>
+        <span class="otag">Where it started</span>
+        <h3>My family’s Jamaican shop, restaurants, and food truck</h3>
+        <p>Before any title, I worked in my family’s businesses. That is where I first learned what it means to serve a community.</p>
+      </div>
+    </div>
+    <div class="edu">
+      <span><b>MPA</b> Public &amp; Nonprofit Management &amp; Policy, NYU Wagner, 2026</span>
+      <span><b>M.S.Ed.</b> Higher Education and Student Affairs, Indiana University, 2019</span>
+      <span><b>B.A.</b> Biology, NYU, 2015</span>
+    </div>
+  </div>
+</section>
+
+<section class="band honors" id="recognition">
+  <div class="wrap">
+    <div class="head">
+      <h2>Recognition</h2>
+      <p>Awards and fellowships, 2018 to 2024.</p>
+    </div>
+    <ul class="awards clip" id="awards"></ul>
+    <button type="button" class="btn more" id="more-awards" aria-controls="awards" aria-expanded="false">Show all awards</button>
+    <h3>Selected talks</h3>
+    <ul class="talks" id="talks"></ul>
+    <div class="btns tcta">
+      <a class="btn" href="#contact">Invite me to speak</a>
+      <a class="btn ghost" href="simone-francis-speaker-one-sheet.pdf" download>Download speaker one-sheet (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<section class="band gallery" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <h2>In the room</h2>
+      <div class="gnav">
+        <button type="button" class="gbtn" data-dir="-1" aria-label="Previous photos">&#8592;</button>
+        <button type="button" class="gbtn" data-dir="1" aria-label="Next photos">&#8594;</button>
+      </div>
+    </div>
+    <ul class="shots" id="shots">
+      <li><figure><img src="img/speaking-stage.jpg" alt="Simone speaking at a podium on stage" loading="lazy" width="870" height="893"><figcaption>Ceremony</figcaption></figure></li>
+      <li><figure><img src="img/fireside-chat.jpg" alt="Simone moderating a fireside chat on a couch, both holding microphones" loading="lazy" width="1180" height="753"><figcaption>Fireside Chat</figcaption></figure></li>
+      <li><figure><img src="img/cafe-gathering.jpg" alt="Simone speaking to a crowd inside a café" loading="lazy" width="1182" height="1362"><figcaption>Community Gathering</figcaption></figure></li>
+      <li><figure><img src="img/storytellers.jpg" alt="A crowd gathered under a screen reading Creative Team, Storytellers Portrait Series" loading="lazy" width="1400" height="890"><figcaption>Exhibition</figcaption></figure></li>
+      <li><figure><img src="img/nyu-celebration.jpg" alt="Simone presenting an award to a student on stage at NYU" loading="lazy" width="1200" height="814"><figcaption>Award Recognition</figcaption></figure></li>
+      <li><figure><img src="img/keynote.jpg" alt="Simone speaking at a podium, gesturing to the audience" loading="lazy" width="1220" height="823"><figcaption>Research Summit</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band offers" id="offers">
+  <div class="wrap">
+    <div class="head">
+      <h2>Ways to work with me</h2>
+      <p>Pick a line. I’ll meet you at the platform.</p>
+    </div>
+    <ul class="olist">
+      <li style="--c:var(--green)"><span class="b g">1</span><h3>Keynotes and talks</h3><p>Inspiring conversations on belonging, community, and the power of creative spaces, tailored to each audience and setting.</p><p class="for">For conferences, campuses, and corporate events</p><a href="#contact">Book a talk</a></li>
+      <li style="--c:var(--orange)"><span class="b o">2</span><h3>Workshops and facilitation</h3><p>Interactive sessions that help teams and students lead with authenticity, build community, and turn values into action.</p><p class="for">For teams, student cohorts, and community organizations</p><a href="#contact">Plan a workshop</a></li>
+      <li style="--c:var(--gold)"><span class="b y">3</span><h3>Event curation and hosting</h3><p>Thoughtfully designed fireside chats, panels, and gatherings, from concept to close, including in Black and Brown-owned spaces across NYC.</p><p class="for">For brands, nonprofits, and cultural institutions</p><a href="#contact">Host with me</a></li>
+      <li style="--c:var(--blue)"><span class="b u">4</span><h3>Strategy and partnerships</h3><p>Program design, immersive learning journeys, digital products, and social impact strategy built for lasting, measurable results.</p><p class="for">For companies, nonprofits, and public sector partners</p><a href="#contact">Start a partnership</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Let’s work together!</h2>
+    <p>I speak, lead workshops, host events, and facilitate experiences for schools, universities, and organizations, and I build partnerships with business owners, brands, and community organizations. Whether the room is full of students or community members across the city, my aim is the same: building community, amplifying voices, and turning both into lasting social change.</p>
+    <div class="cgrid">
+      <div class="tally">
+        <iframe data-tally-src="https://tally.so/embed/dbA1ZN?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="440" frameborder="0" marginheight="0" marginwidth="0" title="Work with Simone A. Francis"></iframe>
+        <p class="tfall">Form not loading? <a href="https://tally.so/r/dbA1ZN" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+      </div>
+      <div class="direct">
+        <h3>Or write directly</h3>
+        <p><span>Speaking, workshops, and general inquiries</span><a href="mailto:simone@anansicreativestudio.com">simone@anansicreativestudio.com</a></p>
+        <p><span>Education inquiries and NYU partnerships</span><a href="mailto:s.francis@nyu.edu">s.francis@nyu.edu</a></p>
+        <p><span>NYC events, Woven, and The Lab</span><a href="mailto:simone@wovenvillage.com">simone@wovenvillage.com</a></p>
+        <p><span>Elsewhere</span><a href="https://www.linkedin.com/in/sifrancis">LinkedIn</a></p>
+      </div>
+    </div>
+    <div class="strip" aria-hidden="true"><i style="background:var(--green)"></i><i style="background:var(--orange)"></i><i style="background:var(--blue)"></i><i style="background:var(--gold)"></i></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Simone A. Francis · New York City · simone@anansicreativestudio.com</span>
+    <nav aria-label="Elsewhere">
+      <a href="https://www.linkedin.com/in/sifrancis">LinkedIn</a>
+      <a href="https://anansicreativestudio.com">Anansi Creative Studio</a>
+      <a href="https://wovenvillage.com">Woven</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+{
+  const work = [
+    ["2026", "Founder", "Woven"],
+    ["2026", "Associate Director, Strategic Community Engagement and Impact", "New York University"],
+    ["2025", "Graduate Consultant", "City of Atlanta, Mayor’s Office of Partnerships and Policy"],
+    ["2021", "Founder and Creative Director", "Anansi Creative Studio"],
+    ["2021", "Assistant Director, Student Services and Special Projects", "New York University"],
+    ["2020", "Assistant Director, Diversity, Inclusion, and Student Engagement", "Berklee College of Music and Boston Conservatory at Berklee"],
+    ["2017", "Graduate Supervisor, Diversity Education", "Indiana University"],
+    ["2015", "Senior Global Leadership Fellow, Diversity and Community Engagement", "NYU Shanghai"]
+  ];
+  const awards = [
+    ["2024", "Advancing Inclusion and Belonging Administrator Award", "NYU CMEP"],
+    ["2023", "Administrator of the Year", "NYU Academic Achievement Program"],
+    ["2023", "30 Under 40 Sawubona Award", "Pan African Network"],
+    ["2023", "Women’s Entrepreneurship Certificate", "Bank of America Institute at Cornell"],
+    ["2021", "Alumni Trailblazer Award", "NYU Academic Achievement Program"],
+    ["2021", "Chase for Business x Luminary Fellow", "Chase for Business"],
+    ["2021", "Recognition and Acknowledgment of Staff Support for Creativity & Innovation", "Berklee College of Music"],
+    ["2018", "Educational Resources & Membership Engagement Fellow", "Diversity Abroad"]
+  ];
+  const talks = [
+    ["2026", "Fireside Chat: Family, Home, and Belonging", "With Chronixx"],
+    ["2026", "Transformative Immersion: Designing Student Experiences With Reciprocity and Reflection", "With K. Egbozie, ACPA Convention, Baltimore"],
+    ["2023", "Curating Freedom: Creative Spaces for Black Joy in Education", "ACPA Convention, New Orleans"],
+    ["2022", "Women of Color Leadership Panel", "NYU Liberal Studies"],
+    ["2022", "Creating Change & Transformation in Community Ecosystems", "Facilitator, Atlantic Theater Company"],
+    ["2021", "Exploring Deepa Iyer’s Social Change Ecosystem", "Facilitator, Atlantic Theater Company"],
+    ["2021", "Career Management for BIPOC Students: Authenticity in the Workplace & Mentorship Workshops", "Facilitator, NYU School of Professional Studies"],
+    ["2021", "Art as Activism", "Two-part series with J. Brooks, Stockton University Black History Month"]
+  ];
+  const shots = document.getElementById("shots");
+  document.querySelectorAll(".gbtn").forEach(b => b.addEventListener("click", () => {
+    shots.scrollBy({left: Number(b.dataset.dir) * shots.clientWidth * 0.8, behavior: "smooth"});
+  }));
+  const partners = ["Tremont Health Action Center", "NBCUniversal", "Google", "SONY", "NYC Football Club", "Mastercard", "Syneos Health", "Disney"];
+  const trips = [
+    ["2027", "Washington, DC", "Architects of Power & Place: Policy, Community Wealth, and Civic Innovation", "us", true],
+    ["2026", "Los Angeles", "Liberation in Action", "us"],
+    ["2025", "Ghana", "Exploring Culture & Tradition in Ghana", "intl"],
+    ["2024", "United Arab Emirates", "Bridging Culture in the Middle East", "intl"],
+    ["2019", "Atlanta", "Rooted in a Dream: Civil Rights Immersion", "us"],
+    ["2018", "Washington, DC", "The Power of Systems, Spirituality, Movements & Money: Civil Rights Immersion", "us"],
+    ["2017", "Cambodia", "Community Development", "intl"],
+    ["2016", "Guizhou, China", "Community Building & Construction", "intl"]
+  ];
+  const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById("stops").innerHTML = partners.map(n => `<li>${esc(n)}</li>`).join("");
+  const tripsEl = document.getElementById("trips");
+  const drawTrips = f => { tripsEl.innerHTML = trips.filter(t => f === "all" || t[3] === f).map(([y, pl, t, , soon]) =>
+    `<li><span class="yr">${esc(y)}${soon ? '<span class="soon">Upcoming</span>' : ''}</span><span class="pl">${esc(pl)}</span><span class="t">${esc(t)}</span></li>`).join(""); };
+  drawTrips("all");
+  document.querySelectorAll(".filt button").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll(".filt button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+    drawTrips(b.dataset.f);
+  }));
+  const mb = document.getElementById("menu-btn"), ml = document.getElementById("menu-list");
+  const setMenu = open => { mb.setAttribute("aria-expanded", open); ml.hidden = !open; };
+  mb.addEventListener("click", e => { e.stopPropagation(); setMenu(ml.hidden); if (!ml.hidden) ml.querySelector("a").focus(); });
+  ml.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("click", e => { if (!e.target.closest(".menu")) setMenu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !ml.hidden) { setMenu(false); mb.focus(); } });
+  document.querySelectorAll("[data-card]").forEach(a => a.addEventListener("click", () => {
+    const c = document.querySelector(a.getAttribute("href"));
+    if (!c) return; c.classList.remove("flash"); void c.offsetWidth; c.classList.add("flash");
+    setTimeout(() => c.classList.remove("flash"), 1600);
+  }));
+  document.getElementById("route").innerHTML = work.map(([y, r, o]) =>
+    `<li><span class="yr">${esc(y)}</span><span class="dot"></span><span class="role">${esc(r)}<span class="org">${esc(o)}</span></span></li>`).join("");
+  const more = document.getElementById("more-awards"), awEl = document.getElementById("awards");
+  more.addEventListener("click", () => { const open = awEl.classList.toggle("clip") === false; more.setAttribute("aria-expanded", open); more.textContent = open ? "Show fewer awards" : "Show all awards"; });
+  // Train car that rides each hero line in turn
+  const car = document.getElementById("car"), hero = document.querySelector(".hero"), paths = [...document.querySelectorAll(".lines path")];
+  if (car && paths.length && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    let line = 1, down = true, start = null, visible = true, RUN = 6000, GAP = 900;
+    new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(hero);
+    const tick = t => {
+      requestAnimationFrame(tick);
+      if (!visible || getComputedStyle(document.querySelector(".lines")).display === "none") { car.style.opacity = 0; return; }
+      if (start === null) start = t;
+      const e = t - start;
+      if (e > RUN + GAP) { start = t; line = (line + 1) % paths.length; down = !down; return; }
+      if (e > RUN) { car.style.opacity = 0; return; }
+      const p = paths[line], L = p.getTotalLength(), w = hero.clientWidth / 1000, h = hero.clientHeight / 1000;
+      const d = down ? L - (e / RUN) * L : (e / RUN) * L, a = p.getPointAtLength(d), b = p.getPointAtLength(Math.min(L, d + 2));
+      const ang = Math.atan2((b.y - a.y) * h, (b.x - a.x) * w) * 180 / Math.PI;
+      car.style.opacity = 1;
+      car.style.transform = `translate(${a.x * w}px, ${a.y * h}px) rotate(${ang}deg)`;
+    };
+    requestAnimationFrame(tick);
+  }
+  document.getElementById("awards").innerHTML = awards.map(([y, n, f]) =>
+    `<li><span class="y">${esc(y)}</span><span class="n">${esc(n)}</span><span class="f">${esc(f)}</span></li>`).join("");
+  document.getElementById("talks").innerHTML = talks.map(([y, t, w]) =>
+    `<li><span class="y">${esc(y)}</span><div><i>${esc(t)}</i><span>${esc(w)}</span></div></li>`).join("");
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script>
+(function(){
+  var load=function(){document.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(f){f.src=f.dataset.tallySrc;});};
+  if(typeof Tally!=="undefined"){Tally.loadEmbeds();return;}
+  var s=document.createElement("script");s.src="https://tally.so/widgets/embed.js";
+  s.onload=function(){typeof Tally!=="undefined"?Tally.loadEmbeds():load();};s.onerror=load;document.body.appendChild(s);
+})();
+</script>
+</body>
+</html>
