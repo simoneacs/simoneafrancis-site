@@ -54,6 +54,9 @@ header{position:sticky;top:0;z-index:5;background:var(--sign);color:#fff;border-
 header .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
 .mark{font:800 20px/1 Archivo,Arial,sans-serif;font-stretch:85%;text-decoration:none;display:flex;align-items:center;gap:10px}
 .hdr{display:flex;align-items:center;gap:14px}
+.hnews{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:999px;border:3px solid var(--gold);color:#fff;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.hnews:hover,.hnews:focus-visible{background:var(--gold);color:#111;outline:none}
+.hnews .short{display:none}
 .hcta{color:#fff;font-weight:700;font-size:15px;text-decoration:none;padding:10px 4px}
 .hcta:hover,.hcta:focus-visible{text-decoration:underline;text-underline-offset:5px}
 .menu{position:relative}
@@ -278,12 +281,17 @@ footer nav a{color:#fff}
   .portrait{justify-self:center;width:min(100%,380px)}
   .tag{left:10px}
   .hcta{display:none}
+  .hnews .long{display:none}.hnews .short{display:inline}
+  .hnews{width:44px;height:44px;padding:0;justify-content:center}
+  .hdr{gap:8px}
   .lines{display:none}
   .route li{grid-template-columns:4.2em 38px minmax(0,1fr)}
   .route::before,.route::after{left:calc(4.2em + 13px)}
   .origin{grid-template-columns:4.2em 38px minmax(0,1fr)}
 }
 @media(max-width:420px){.awards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){header .wrap{gap:8px}.mark{font-size:16px}}
+@media(max-width:374px){.mark{font-size:14px;gap:6px}}
 .honors .more{display:none;cursor:pointer;font:700 16px/1 Inter,sans-serif;margin:-36px 0 48px}
 @media(max-width:760px){.awards.clip li:nth-child(n+5){display:none}.honors .more{display:inline-flex}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -295,6 +303,7 @@ footer nav a{color:#fff}
   <div class="wrap">
     <a class="mark" href="#top"><span class="b y" aria-hidden="true">S</span>Simone A. Francis</a>
     <div class="hdr">
+      <a class="hnews" href="https://simone-as-newsletter.beehiiv.com/" target="_blank" rel="noopener" aria-label="Subscribe to my email newsletter, The Crosstown Local (opens in a new tab)"><span class="long">Subscribe to my newsletter</span><span class="short" aria-hidden="true"><svg width="20" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="1.5" y="1.5" width="17" height="13" rx="2"/><path d="M2 3l8 6 8-6"/></svg></span></a>
       <a class="hcta" href="#offers">Work with me</a>
       <div class="menu">
         <button id="menu-btn" class="mbtn" aria-expanded="false" aria-controls="menu-list">
@@ -306,7 +315,8 @@ footer nav a{color:#fff}
           <li><a href="#woven"><b style="background:var(--orange)"></b>Woven</a></li>
           <li><a href="#work"><b style="background:var(--green)"></b>Work</a></li>
           <li><a href="#recognition"><b style="background:var(--gold)"></b>Recognition</a></li>
-          <li><a href="#gallery"><b style="background:var(--green)"></b>In the room</a></li>
+          <li><a href="#gallery"><b style="background:var(--green)"></b>Curated Moments</a></li>
+          <li><a href="https://simone-as-newsletter.beehiiv.com/" target="_blank" rel="noopener"><b style="background:var(--gold)"></b>Newsletter: The Crosstown Local</a></li>
           <li><a href="#offers"><b style="background:var(--blue)"></b>Work with me</a></li>
           <li><a href="#contact"><b style="background:var(--orange)"></b>Contact</a></li>
         </ul>
@@ -512,7 +522,7 @@ footer nav a{color:#fff}
 <section class="band gallery" id="gallery">
   <div class="wrap">
     <div class="head">
-      <h2>In the room</h2>
+      <h2>Curated Moments</h2>
       <div class="gnav">
         <button type="button" class="gbtn" data-dir="-1" aria-label="Previous photos">&#8592;</button>
         <button type="button" class="gbtn" data-dir="1" aria-label="Next photos">&#8594;</button>
@@ -573,6 +583,7 @@ footer nav a{color:#fff}
       <a href="https://www.linkedin.com/in/sifrancis">LinkedIn</a>
       <a href="https://anansicreativestudio.com">Anansi Creative Studio</a>
       <a href="https://wovenvillage.com">Woven</a>
+      <a href="https://simone-as-newsletter.beehiiv.com/">The Crosstown Local</a>
     </nav>
   </div>
 </footer>
